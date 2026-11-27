@@ -1,7 +1,7 @@
 Vulcan B2 - AI aircraft for DCS World
 =====================================
 
-Version 1.0 (release candidate). Avro Vulcan B.2 for the Mission Editor.
+Version 1.0 Avro Vulcan B.2.
 Computer-controlled only: there is no cockpit and it cannot be flown by a
 player. Credits and licence notes: CREDITS.txt.
 
@@ -31,11 +31,6 @@ Mission setup
     341 kt TAS cruise at 20,000 ft
     505 kt TAS at 40,000 ft
     ceiling about 56,000 ft
-- Weights: empty 105,000 lb; internal fuel 74,000 lb; maximum take-off
-  204,000 lb (rated); overload limit 250,000 lb.
-- Callsigns: the stock DCS callsign list plus Ascot (UK). Missions saved
-  with the prerelease callsigns (Vulcan, Blackbuck, Scampton, Waddington)
-  show no callsign; pick a new one in the Mission Editor.
 
 Liveries
 - standard (default), XH558 and XM607 Black Buck. Pick them in the
@@ -54,21 +49,7 @@ Loadouts (bomb bay: 21 x 1000 lb)
   flares). The AI releases them under SAM and fighter attack (tested).
 - For a full-load drop use the Carpet Bombing task (see known issues).
 
-Damage and wreck
-- Multi-cell damage model: wings, elevons, fin, engines, bomb bay, nose and
-  landing gear can be damaged or lost. A destroyed aircraft leaves a wreck
-  and debris (wing sections, elevons and fin).
 
 Air-to-air refuelling
 - Receives fuel by probe from a drogue tanker (for example the Victor K2 mod,
-  KC-135 MPRS or S-3B tanker). Tested: about 24,000 lb taken from a Victor K2.
-
-Known issues
-- Gear and wheel damage shown while parked can clear after a second or so;
-  this is DCS behaviour for gear-down aircraft on the ground.
-- Point Bombing and Attack Unit tasks drop one bomb per pass, as the stock
-  B-52H does in the same test. Use Carpet Bombing to drop the full load in
-  one pass.
-- AGM-45 Shrike falls short of a Kub radar when fired from about 20,000 ft,
-  9.6-10.9 nm out; the stock F-4E does the same. This is DCS Shrike
-  guidance, not a Vulcan fault.
+  KC-135 MPRS or S-3B tanker).
