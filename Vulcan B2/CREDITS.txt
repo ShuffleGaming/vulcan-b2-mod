@@ -1,0 +1,60 @@
+Vulcan B2 - credits and licence notes
+=====================================
+
+Authors
+- Andrew ("Shuffle", WildWolves Mods): direction, testing, release.
+- AI assistance (Claude, Anthropic): Lua, damage model, liveries, debris,
+  damage textures, drag chute, test suite, documentation.
+
+3D model (Shapes\Vulcan_B2.edm and its animations)
+- "Avro Vulcan B2 Bomber" by Stephen Dowdy (store name "stephendowdy"),
+  bought from CGTrader:
+  https://www.cgtrader.com/3d-models/aircraft/military-aircraft/avro-vulcan-b2-bomber
+  Also listed on Superhive: https://superhivemarket.com/products/avro-vulcan-b2-bomber
+- Licence: CGTrader Royalty Free licence, as shown in the store listing. The
+  licence text was not supplied in the download. The author has given
+  permission to use the model in this mod. Only the converted EDM and DDS
+  files ship; the original source files (OBJ/FBX/Blender) are not
+  redistributed.
+- Modified for DCS: animation split, collision and damage shells, probe,
+  chute housing, glass.
+
+Liveries, debris parts, damage and wreck textures, drag chute
+- XH558 and XM607 Black Buck liveries, vulcan_b2-oblomok-* debris parts,
+  vulcan_b2_damage*/wreck textures, glass texture, vulcan_b2_dragchute.edm:
+  own work for this mod (AI-assisted).
+- wreck model: own build (Vulcan B2 project)
+- Drag chute shape and texture (victor_k2_chute.dds) adapted from our Victor
+  K2 AI mod.
+
+Lua and flight model
+- vulcan_b2.lua is derived from our Victor K2 AI mod Lua, itself derived from
+  the stock KC135MPRS.lua. Damage, callsign, payload and weapon definitions
+  follow stock DCS Lua patterns (B_52H, F-16C, F-4E, A-6E). Stock DCS Lua
+  patterns are used under the Eagle Dynamics EULA.
+- Tanker role removed; probe-and-drogue receiver fields added.
+- Flight-model figures tuned to published Vulcan B2 data: FAS
+  (nuke.fas.org/guide/uk/bomber/vulcan.htm), Smithsonian NASM (Olympus 301),
+  pilotweb.aero (XH558 flight-test articles), vulcantothesky.org,
+  aerospaceweb.org, militaryfactory.com, skytamer.com, britishaviation-ptp,
+  Wikipedia (Avro Vulcan, Operation Black Buck, Blue Steel). Chaff and flare
+  quantities from RAF Historical Society Journal 28 (glossary).
+
+Livery and detail references (photos used for study only, not shipped)
+- "Vulcan bomber 18 May 1982", Ken Griffiths, public domain.
+- "VulcanblackbuckefJM.jpg", Guinnog (assumed), CC BY-SA 3.0, Wikimedia
+  Commons.
+- Other Wikimedia Commons Vulcan photographs checked for licence (XM597,
+  XM598, XM607): public domain, CC BY 2.0 and CC BY-SA 2.0/3.0; authors
+  include Alan Wilson, allen watkin, John M, Tony Hisgett, ozz13x, Clemens
+  Vasters, Ronnie Macdonald, Alexander Cunningham, Jerry Gunner, Kazsta10,
+  RHL Images, Vidarlo. Full list: refs\blackbuck\R2_REFS.md.
+- Some further museum and archive photographs were viewed for colour and layout only; not all are freely licensed, none are copied or shipped. Notes: refs\blackbuck\R5_REFS.md.
+
+Tools
+- Blender 4.2, own EDM-to-Blender import tool and the DCS EDM exporter,
+  Python, DCS World Mission Editor and Model Viewer,
+  Tacview (test logs).
+
+Use: open public release, free for all DCS World players.
+Release candidate 1.0, 27 Nov 2026.
