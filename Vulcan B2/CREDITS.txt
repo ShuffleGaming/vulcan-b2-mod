@@ -2,7 +2,7 @@ Vulcan B2 - credits and licence notes
 =====================================
 
 Authors
-- Shuffle, WildWolves Mods): direction, testing, release.
+- Shuffle, WildWolves Mods: direction, testing, release.
 - Developed with AI assistance
 
 3D model (Shapes\Vulcan_B2.edm and its animations)
